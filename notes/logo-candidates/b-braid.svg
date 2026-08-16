@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round">
+  <!-- 三股线拧成一股：单根线各自游走，交织后同向 -->
+  <path d="M8 18 C18 18 22 46 32 46 C42 46 46 18 56 18" stroke="#3F53FF" stroke-width="5"/>
+  <path d="M8 32 C16 32 22 40 28 40 C36 40 42 24 48 24 C52 24 54 28 56 32" stroke="#8F9BFF" stroke-width="5"/>
+  <path d="M8 46 C18 46 22 18 32 18 C42 18 46 46 56 46" stroke="#5B6CFF" stroke-width="5"/>
+</svg>

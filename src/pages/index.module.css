@@ -1,0 +1,300 @@
+/* Loom 落地页样式。令牌统一走 src/css/custom.css 的 --loom-* 变量。 */
+
+.landing {
+  background: var(--loom-bg);
+  color: var(--loom-text);
+}
+
+.eyebrow {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: var(--ifm-color-primary);
+  margin-bottom: 14px;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  margin-right: 8px;
+  vertical-align: 1px;
+  background: linear-gradient(135deg, #8f9bff, #5b6cff);
+  box-shadow: 0 0 8px rgba(91, 108, 255, 0.6);
+}
+
+/* ── Hero ─────────────────────────────────────────── */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(64px, 9vw, 120px) 0 clamp(48px, 6vw, 80px);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(760px 440px at 22% -12%, var(--loom-glow-strong), transparent 68%),
+    radial-gradient(640px 400px at 82% 8%, var(--loom-glow-violet), transparent 70%),
+    radial-gradient(520px 320px at 60% 105%, var(--loom-glow-strong), transparent 72%);
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--loom-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--loom-grid) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(820px 520px at 50% 0%, #000 30%, transparent 78%);
+  mask-image: radial-gradient(820px 520px at 50% 0%, #000 30%, transparent 78%);
+}
+.hero .container { position: relative; z-index: 1; }
+.heroGrid {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 56px;
+  align-items: center;
+}
+@media (max-width: 996px) {
+  .heroGrid { grid-template-columns: 1fr; }
+}
+.heroTitle {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+  margin: 0 0 20px;
+}
+.heroLead {
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--loom-text-secondary);
+  max-width: 34em;
+  margin-bottom: 28px;
+}
+.heroButtons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.heroNote {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--loom-text-tertiary);
+}
+.heroVisual { min-width: 0; }
+
+.gradientText {
+  background: linear-gradient(92deg, #8f9bff, #5b6cff 42%, #8b5cf6 78%, #b18cff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.heroButtons :global(.button--primary) {
+  border: none;
+  color: #fff;
+  background: linear-gradient(135deg, #7a88ff, #4c5dfb);
+  box-shadow: 0 4px 20px rgba(91, 108, 255, 0.38);
+  transition: box-shadow 0.15s ease-out, filter 0.15s ease-out, transform 0.15s ease-out;
+}
+.heroButtons :global(.button--primary):hover {
+  color: #fff;
+  filter: brightness(1.08);
+  box-shadow: 0 8px 30px rgba(91, 108, 255, 0.55);
+  transform: translateY(-1px);
+}
+.heroButtons :global(.button--outline) {
+  color: var(--loom-text);
+  border: 1px solid var(--loom-border);
+  background: var(--loom-surface-2);
+  transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out, transform 0.15s ease-out;
+}
+.heroButtons :global(.button--outline):hover {
+  color: var(--loom-text);
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 3px var(--loom-glow-strong);
+  transform: translateY(-1px);
+}
+
+/* ── 截图占位 ─────────────────────────────────────── */
+.phImg {
+  aspect-ratio: 16 / 10;
+  border: 1px dashed var(--loom-border);
+  border-radius: 14px;
+  background:
+    radial-gradient(320px 200px at 50% 0%, var(--loom-glow-strong), transparent 75%),
+    var(--loom-surface-2);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  color: var(--loom-text-tertiary);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 12.5px;
+  line-height: 1.9;
+  letter-spacing: 0.03em;
+}
+
+/* ── 通用区块 ─────────────────────────────────────── */
+.section { padding: clamp(56px, 7vw, 96px) 0; }
+.sectionAlt {
+  background: var(--loom-surface);
+  border-block: 1px solid var(--loom-border-subtle);
+}
+.sectionHeading { max-width: 46em; margin-bottom: clamp(32px, 4vw, 48px); }
+.sectionTitle {
+  font-size: clamp(28px, 3.4vw, 40px);
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  font-weight: 620;
+  margin: 0;
+}
+.sectionLead {
+  margin-top: 14px;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--loom-text-secondary);
+  max-width: 46em;
+}
+
+/* ── 卡片网格 ─────────────────────────────────────── */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 996px) {
+  .cardGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .cardGrid { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--loom-surface);
+  border: 1px solid var(--loom-border-subtle);
+  border-radius: 12px;
+  padding: 24px;
+  transition: border-color 0.16s ease-out, box-shadow 0.16s ease-out, transform 0.16s ease-out;
+}
+.card:hover {
+  border-color: var(--loom-border);
+  box-shadow: 0 10px 34px -12px rgba(91, 108, 255, 0.35);
+  transform: translateY(-2px);
+}
+.sectionAlt .card { background: var(--loom-surface-2); }
+.cardTag {
+  display: inline-block;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: var(--ifm-color-primary);
+  background: var(--loom-glow-strong);
+  border: 1px solid rgba(91, 108, 255, 0.28);
+  border-radius: 999px;
+  padding: 2px 10px;
+  margin-bottom: 12px;
+}
+.cardTitle { font-size: 17px; margin: 0 0 8px; }
+.cardDesc {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--loom-text-secondary);
+  margin: 0;
+}
+
+/* ── 功能图文交替 ─────────────────────────────────── */
+.featureList { display: flex; flex-direction: column; gap: clamp(48px, 6vw, 80px); }
+.featureRow {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 48px;
+  align-items: center;
+}
+.featureRowReverse .featureCopy { order: 2; }
+.featureRowReverse .featureVisual { order: 1; }
+@media (max-width: 996px) {
+  .featureRow { grid-template-columns: 1fr; }
+  .featureRowReverse .featureCopy { order: 0; }
+  .featureRowReverse .featureVisual { order: 1; }
+}
+.featureTitle {
+  font-size: clamp(22px, 2.4vw, 28px);
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  margin: 0 0 12px;
+}
+.featureDesc {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--loom-text-secondary);
+  margin: 0;
+  max-width: 34em;
+}
+
+/* ── FAQ ──────────────────────────────────────────── */
+.faqList { max-width: 760px; }
+.faqItem {
+  border-top: 1px solid var(--loom-border-subtle);
+  padding: 18px 0;
+}
+.faqItem:last-child { border-bottom: 1px solid var(--loom-border-subtle); }
+.faqQ {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16.5px;
+  line-height: 1.5;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: baseline;
+}
+.faqQ::-webkit-details-marker { display: none; }
+.faqQ::after {
+  content: '+';
+  font-family: var(--ifm-font-family-monospace);
+  color: var(--loom-text-tertiary);
+  font-weight: 400;
+}
+.faqItem[open] .faqQ::after { content: '–'; }
+.faqA {
+  color: var(--loom-text-secondary);
+  margin: 12px 0 0;
+  max-width: 62ch;
+  line-height: 1.75;
+}
+
+/* ── 下载区 ───────────────────────────────────────── */
+.downloadBand {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--loom-border-subtle);
+}
+.downloadBand::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(640px 340px at 50% 115%, var(--loom-glow-strong), transparent 70%),
+    radial-gradient(460px 260px at 12% -20%, var(--loom-glow-violet), transparent 72%),
+    radial-gradient(460px 260px at 88% -20%, var(--loom-glow-strong), transparent 72%);
+}
+.downloadBand::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--loom-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--loom-grid) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(680px 420px at 50% 100%, #000 25%, transparent 75%);
+  mask-image: radial-gradient(680px 420px at 50% 100%, #000 25%, transparent 75%);
+}
+.downloadBand .container { position: relative; z-index: 1; }

@@ -1,0 +1,85 @@
+/**
+ * Loom 官网主题。令牌来自 loom-desktop/docs/01-design-language.md：
+ * 暗色为默认，低彩度中性灰阶，单一靛蓝强调色。
+ */
+
+:root {
+  /* 品牌靛蓝 */
+  --ifm-color-primary: #5b6cff;
+  --ifm-color-primary-dark: #3f53ff;
+  --ifm-color-primary-darker: #3146ff;
+  --ifm-color-primary-darkest: #0f26f7;
+  --ifm-color-primary-light: #7785ff;
+  --ifm-color-primary-lighter: #8592ff;
+  --ifm-color-primary-lightest: #aeb6ff;
+
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: -apple-system, BlinkMacSystemFont, 'SF Pro Text',
+    'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --ifm-font-family-monospace: 'SF Mono', ui-monospace, 'JetBrains Mono',
+    Menlo, 'PingFang SC', monospace;
+  --ifm-border-radius: 10px;
+  --docusaurus-highlighted-code-line-bg: rgba(91, 108, 255, 0.12);
+
+  /* 落地页令牌（与产品色板一致） */
+  --loom-bg: #f7f8fa;
+  --loom-surface: #ffffff;
+  --loom-surface-2: #f2f4f7;
+  --loom-border: #dfe3e9;
+  --loom-border-subtle: #eaedf2;
+  --loom-text: #12151a;
+  --loom-text-secondary: #5a6372;
+  --loom-text-tertiary: #8a93a3;
+  --loom-accent: #5b6cff;
+  --loom-accent-soft: rgba(91, 108, 255, 0.12);
+  --loom-grid: rgba(18, 21, 26, 0.045);
+  --loom-glow-strong: rgba(91, 108, 255, 0.16);
+  --loom-glow-violet: rgba(139, 92, 246, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #6e7dff;
+  --ifm-color-primary-dark: #5b6cff;
+  --ifm-color-primary-darker: #4c5dfb;
+  --ifm-color-primary-darkest: #3a4cf2;
+  --ifm-color-primary-light: #818eff;
+  --ifm-color-primary-lighter: #8f9bff;
+  --ifm-color-primary-lightest: #b3bbff;
+
+  --ifm-background-color: #0b0d10;
+  --ifm-background-surface-color: #12151a;
+  --docusaurus-highlighted-code-line-bg: rgba(91, 108, 255, 0.2);
+
+  --loom-bg: #0b0d10;
+  --loom-surface: #12151a;
+  --loom-surface-2: #1a1e25;
+  --loom-border: #2e3440;
+  --loom-border-subtle: #212632;
+  --loom-text: #e6e9ef;
+  --loom-text-secondary: #9ba3b0;
+  --loom-text-tertiary: #6b7280;
+  --loom-accent: #5b6cff;
+  --loom-accent-soft: rgba(91, 108, 255, 0.16);
+  --loom-grid: rgba(148, 163, 184, 0.07);
+  --loom-glow-strong: rgba(91, 108, 255, 0.26);
+  --loom-glow-violet: rgba(139, 92, 246, 0.16);
+}
+
+/* 导航栏下载按钮：渐变胶囊，两种主题下文字始终白色 */
+.navbar-download {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff !important;
+  background: linear-gradient(135deg, #7a88ff, #4c5dfb);
+  box-shadow: 0 2px 12px rgba(91, 108, 255, 0.35);
+  transition: box-shadow 0.15s ease-out, filter 0.15s ease-out;
+}
+.navbar-download:hover {
+  color: #fff !important;
+  filter: brightness(1.08);
+  box-shadow: 0 4px 18px rgba(91, 108, 255, 0.5);
+}

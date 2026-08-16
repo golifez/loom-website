@@ -1,0 +1,222 @@
+.root {
+  margin: 20px 0;
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 190px;
+  gap: 14px;
+  align-items: stretch;
+}
+
+.main {
+  min-width: 0;
+}
+
+/* ── 分层面板 ─────────────────────────────────────── */
+.band {
+  border: 1px solid var(--band);
+  border-radius: 12px;
+  padding: 12px;
+  background: color-mix(in srgb, var(--band) 7%, var(--loom-surface));
+}
+
+.bandHead {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--band);
+  align-self: center;
+  flex: none;
+}
+
+.bandName {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--loom-text);
+  white-space: nowrap;
+}
+
+.bandDesc {
+  font-size: 12px;
+  color: var(--loom-text-secondary);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.card {
+  background: var(--loom-surface);
+  border: 1px solid var(--loom-border-subtle);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.cardName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--loom-text);
+}
+
+.cardCap {
+  font-size: 12px;
+  color: var(--loom-text-secondary);
+  margin-top: 3px;
+  line-height: 1.55;
+}
+
+/* ── 接入方（边界外） ─────────────────────────────── */
+.clients {
+  border: 1px dashed #2dd4bf;
+  border-radius: 12px;
+  padding: 12px;
+  background: color-mix(in srgb, #2dd4bf 5%, var(--loom-surface));
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--loom-text-secondary);
+  margin-bottom: 10px;
+  font-family: var(--ifm-font-family-monospace);
+}
+
+/* ── 层间连接 ─────────────────────────────────────── */
+.flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 7px 0;
+  color: var(--loom-text-tertiary);
+  font-size: 12px;
+}
+
+.arrow {
+  font-size: 10px;
+  line-height: 1;
+}
+
+/* ── 能力层 + 模型供应商 ──────────────────────────── */
+.capRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.vendors {
+  border: 1px dashed #8b5cf6;
+  border-radius: 12px;
+  padding: 12px;
+  background: color-mix(in srgb, #8b5cf6 5%, var(--loom-surface));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vendors .card {
+  border-color: color-mix(in srgb, #8b5cf6 35%, var(--loom-border-subtle));
+}
+
+/* ── 横切列 ───────────────────────────────────────── */
+.cross {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.crossTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--loom-text-secondary);
+  font-family: var(--ifm-font-family-monospace);
+}
+
+.crossCard {
+  border: 1px solid color-mix(in srgb, var(--band) 55%, var(--loom-border));
+  border-left: 3px solid var(--band);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: color-mix(in srgb, var(--band) 6%, var(--loom-surface));
+  flex: 1;
+}
+
+/* ── 语言平面 ─────────────────────────────────────── */
+.planes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.plane {
+  border: 1px solid color-mix(in srgb, var(--band) 55%, var(--loom-border));
+  border-top: 3px solid var(--band);
+  border-radius: 10px;
+  padding: 12px;
+  background: color-mix(in srgb, var(--band) 6%, var(--loom-surface));
+}
+
+.planeHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.planeLang {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--band);
+  font-family: var(--ifm-font-family-monospace);
+}
+
+.contracts {
+  margin-top: 10px;
+  border: 1px dashed var(--loom-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.contracts .cardName {
+  font-family: var(--ifm-font-family-monospace);
+  flex: none;
+}
+
+/* ── 窄屏 ─────────────────────────────────────────── */
+@media (max-width: 996px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .cross {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .crossCard {
+    flex: 1 1 160px;
+  }
+  .capRow {
+    grid-template-columns: 1fr;
+  }
+  .planes {
+    grid-template-columns: 1fr;
+  }
+}

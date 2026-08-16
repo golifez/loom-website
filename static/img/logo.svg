@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64">
+      <stop offset="0" stop-color="#0E1224"/><stop offset="1" stop-color="#090B14"/>
+    </linearGradient>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64">
+      <stop offset="0" stop-color="#AEB6FF"/><stop offset="1" stop-color="#3146FF"/>
+    </linearGradient>
+    <linearGradient id="mk" gradientUnits="userSpaceOnUse" x1="10" y1="8" x2="56" y2="56">
+      <stop offset="0" stop-color="#C9CEFF"/>
+      <stop offset="0.55" stop-color="#7A88FF"/>
+      <stop offset="1" stop-color="#4C5DFB"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#5B6CFF" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="url(#bg)" stroke="url(#ring)" stroke-width="2"/>
+  <g transform="translate(32 32) scale(0.72) translate(-33 -31)" filter="url(#glow)">
+    <path d="M10 8 V30 Q10 54 34 54 H56" stroke="url(#mk)" stroke-width="6"/>
+    <path d="M18 8 V30 Q18 46 34 46 H56" stroke="url(#mk)" stroke-width="6"/>
+    <path d="M26 8 V30 Q26 38 34 38 H56" stroke="url(#mk)" stroke-width="6"/>
+  </g>
+</svg>

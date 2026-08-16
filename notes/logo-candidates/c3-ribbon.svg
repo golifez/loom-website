@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- C3 · 缎带：加粗 + 每根线独立渐变 + 左上高光 + 投影，圆柱质感 -->
+  <defs>
+    <linearGradient id="s1" gradientUnits="userSpaceOnUse" x1="10" y1="8" x2="40" y2="56">
+      <stop offset="0" stop-color="#B3BBFF"/><stop offset="1" stop-color="#4C5DFB"/>
+    </linearGradient>
+    <linearGradient id="s2" gradientUnits="userSpaceOnUse" x1="18" y1="8" x2="40" y2="48">
+      <stop offset="0" stop-color="#A5AEFF"/><stop offset="1" stop-color="#3F53FF"/>
+    </linearGradient>
+    <linearGradient id="s3" gradientUnits="userSpaceOnUse" x1="26" y1="8" x2="40" y2="40">
+      <stop offset="0" stop-color="#98A4FF"/><stop offset="1" stop-color="#3146FF"/>
+    </linearGradient>
+    <filter id="ds" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1.2" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#ds)">
+    <path d="M10 8 V30 Q10 54 34 54 H56" stroke="url(#s1)" stroke-width="7"/>
+    <path d="M18 8 V30 Q18 46 34 46 H56" stroke="url(#s2)" stroke-width="7"/>
+    <path d="M26 8 V30 Q26 38 34 38 H56" stroke="url(#s3)" stroke-width="7"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1.5" transform="translate(-1.2,-1.2)">
+    <path d="M10 8 V30 Q10 54 34 54 H56"/>
+    <path d="M18 8 V30 Q18 46 34 46 H56"/>
+    <path d="M26 8 V30 Q26 38 34 38 H56"/>
+  </g>
+</svg>

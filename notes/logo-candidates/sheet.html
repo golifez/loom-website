@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body { margin:0; font-family:-apple-system,'PingFang SC',sans-serif; background:#1a1e25; padding:32px; }
+h2 { color:#e6e9ef; font-size:16px; margin:24px 0 12px; font-weight:600; }
+h2:first-child { margin-top:0; }
+.row { display:flex; gap:20px; flex-wrap:wrap; }
+.cell { border-radius:14px; padding:20px 22px; display:flex; flex-direction:column; align-items:center; gap:12px; width:180px; }
+.dark { background:#0b0d10; border:1px solid #212632; }
+.light { background:#f7f8fa; border:1px solid #dfe3e9; }
+.graybg { background:#2a2f3a; border:1px solid #3a4150; }
+.cell img { width:100px; height:100px; }
+.tag { font-size:13px; font-weight:600; }
+.dark .tag, .graybg .tag { color:#e6e9ef; } .light .tag { color:#12151a; }
+.sub { font-size:11px; text-align:center; line-height:1.5; }
+.dark .sub, .graybg .sub { color:#9ba3b0; } .light .sub { color:#5a6372; }
+.sizes { display:flex; gap:16px; align-items:flex-end; }
+.cap { font-size:11px; color:#9ba3b0; margin-top:6px; text-align:center; }
+</style></head><body>
+<h2>C4 变体 · 暗色（默认主题）</h2>
+<div class="row">
+  <div class="cell dark"><img src="c4-app.svg"><div class="tag">C4 · 原版</div><div class="sub">深靛底 + 光晕</div></div>
+  <div class="cell dark"><img src="c4a-deep.svg"><div class="tag">C4a · 深海光晕</div><div class="sub">更深的底、更强的光晕</div></div>
+  <div class="cell dark"><img src="c4b-bright.svg"><div class="tag">C4b · 亮靛底</div><div class="sub">靛蓝底 + 近白图形</div></div>
+  <div class="cell dark"><img src="c4c-sheen.svg"><div class="tag">C4c · 纯黑光泽</div><div class="sub">近黑底 + 左上柔光</div></div>
+  <div class="cell dark"><img src="c4d-ring.svg"><div class="tag">C4d · 渐变描边</div><div class="sub">暗底 + 靛蓝渐变光边</div></div>
+  <div class="cell dark"><img src="c4e-extrude.svg"><div class="tag">C4e · 立体底版</div><div class="sub">底版 + 挤出厚度</div></div>
+</div>
+<h2>浅色背景</h2>
+<div class="row">
+  <div class="cell light"><img src="c4-app.svg"><div class="tag">C4</div></div>
+  <div class="cell light"><img src="c4a-deep.svg"><div class="tag">C4a</div></div>
+  <div class="cell light"><img src="c4b-bright.svg"><div class="tag">C4b</div></div>
+  <div class="cell light"><img src="c4c-sheen.svg"><div class="tag">C4c</div></div>
+  <div class="cell light"><img src="c4d-ring.svg"><div class="tag">C4d</div></div>
+  <div class="cell light"><img src="c4e-extrude.svg"><div class="tag">C4e</div></div>
+</div>
+<h2>中性灰背景（Dock / 任务栏场景）</h2>
+<div class="row">
+  <div class="cell graybg"><img src="c4-app.svg"><div class="tag">C4</div></div>
+  <div class="cell graybg"><img src="c4a-deep.svg"><div class="tag">C4a</div></div>
+  <div class="cell graybg"><img src="c4b-bright.svg"><div class="tag">C4b</div></div>
+  <div class="cell graybg"><img src="c4c-sheen.svg"><div class="tag">C4c</div></div>
+  <div class="cell graybg"><img src="c4d-ring.svg"><div class="tag">C4d</div></div>
+  <div class="cell graybg"><img src="c4e-extrude.svg"><div class="tag">C4e</div></div>
+</div>
+<h2>小尺寸可读性（favicon / 导航栏）</h2>
+<div class="row">
+  <div class="cell dark" style="width:auto; flex-direction:row; gap:24px; align-items:center;">
+    <div><div class="sizes"><img src="c4-app.svg" style="width:16px;height:16px"><img src="c4-app.svg" style="width:24px;height:24px"><img src="c4-app.svg" style="width:40px;height:40px"></div><div class="cap">C4</div></div>
+    <div><div class="sizes"><img src="c4a-deep.svg" style="width:16px;height:16px"><img src="c4a-deep.svg" style="width:24px;height:24px"><img src="c4a-deep.svg" style="width:40px;height:40px"></div><div class="cap">C4a</div></div>
+    <div><div class="sizes"><img src="c4b-bright.svg" style="width:16px;height:16px"><img src="c4b-bright.svg" style="width:24px;height:24px"><img src="c4b-bright.svg" style="width:40px;height:40px"></div><div class="cap">C4b</div></div>
+    <div><div class="sizes"><img src="c4c-sheen.svg" style="width:16px;height:16px"><img src="c4c-sheen.svg" style="width:24px;height:24px"><img src="c4c-sheen.svg" style="width:40px;height:40px"></div><div class="cap">C4c</div></div>
+    <div><div class="sizes"><img src="c4d-ring.svg" style="width:16px;height:16px"><img src="c4d-ring.svg" style="width:24px;height:24px"><img src="c4d-ring.svg" style="width:40px;height:40px"></div><div class="cap">C4d</div></div>
+    <div><div class="sizes"><img src="c4e-extrude.svg" style="width:16px;height:16px"><img src="c4e-extrude.svg" style="width:24px;height:24px"><img src="c4e-extrude.svg" style="width:40px;height:40px"></div><div class="cap">C4e</div></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- C1 · 整体渐变：一条对角渐变贯穿三根线 -->
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="10" y1="8" x2="56" y2="56">
+      <stop offset="0" stop-color="#AEB6FF"/>
+      <stop offset="0.5" stop-color="#5B6CFF"/>
+      <stop offset="1" stop-color="#3146FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 8 V30 Q10 54 34 54 H56" stroke="url(#g)" stroke-width="5"/>
+  <path d="M18 8 V30 Q18 46 34 46 H56" stroke="url(#g)" stroke-width="5"/>
+  <path d="M26 8 V30 Q26 38 34 38 H56" stroke="url(#g)" stroke-width="5"/>
+</svg>

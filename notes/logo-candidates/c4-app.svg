@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- C4 · App 图标：深靛渐变底 + 高亮渐变图形 + 微光晕 -->
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64">
+      <stop offset="0" stop-color="#1E2550"/><stop offset="1" stop-color="#0C0F1E"/>
+    </linearGradient>
+    <linearGradient id="mk" gradientUnits="userSpaceOnUse" x1="10" y1="8" x2="56" y2="56">
+      <stop offset="0" stop-color="#C3C9FF"/>
+      <stop offset="0.55" stop-color="#7A88FF"/>
+      <stop offset="1" stop-color="#4C5DFB"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#5B6CFF" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="#8F9BFF" stroke-opacity="0.28"/>
+  <g transform="translate(32 32) scale(0.72) translate(-33 -31)" filter="url(#glow)">
+    <path d="M10 8 V30 Q10 54 34 54 H56" stroke="url(#mk)" stroke-width="6"/>
+    <path d="M18 8 V30 Q18 46 34 46 H56" stroke="url(#mk)" stroke-width="6"/>
+    <path d="M26 8 V30 Q26 38 34 38 H56" stroke="url(#mk)" stroke-width="6"/>
+  </g>
+</svg>

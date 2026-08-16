@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- C4c · 纯黑光泽：近黑底 + 左上柔光，图形发光 -->
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64">
+      <stop offset="0" stop-color="#0D1017"/><stop offset="1" stop-color="#04050A"/>
+    </linearGradient>
+    <radialGradient id="sheen" gradientUnits="userSpaceOnUse" cx="16" cy="12" r="52">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mk" gradientUnits="userSpaceOnUse" x1="10" y1="8" x2="56" y2="56">
+      <stop offset="0" stop-color="#C3C9FF"/>
+      <stop offset="0.55" stop-color="#7A88FF"/>
+      <stop offset="1" stop-color="#4C5DFB"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.8" flood-color="#5B6CFF" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#sheen)"/>
+  <g transform="translate(32 32) scale(0.72) translate(-33 -31)" filter="url(#glow)">
+    <path d="M10 8 V30 Q10 54 34 54 H56" stroke="url(#mk)" stroke-width="6"/>
+    <path d="M18 8 V30 Q18 46 34 46 H56" stroke="url(#mk)" stroke-width="6"/>
+    <path d="M26 8 V30 Q26 38 34 38 H56" stroke="url(#mk)" stroke-width="6"/>
+  </g>
+</svg>

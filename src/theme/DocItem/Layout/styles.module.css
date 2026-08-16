@@ -1,0 +1,49 @@
+.docItemContainer header + *,
+.docItemContainer article > *:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 997px) {
+  .docItemCol {
+    max-width: 75% !important;
+  }
+}
+
+/* ── 右侧目录折叠按钮 ─────────────────────────────── */
+.tocToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--loom-border-subtle);
+  background: var(--loom-surface);
+  color: var(--loom-text-secondary);
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.tocToggle:hover {
+  color: var(--loom-text);
+  border-color: var(--loom-border);
+}
+
+/* 展开态：按钮放在 TOC 列顶部 */
+:global(.col) > .tocToggle {
+  margin: 0 0 8px auto;
+  display: flex;
+  width: fit-content;
+}
+
+/* 收起态：固定在视口右侧中部 */
+.tocToggleFixed {
+  position: fixed;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+  padding: 10px 5px;
+  z-index: 5;
+}
